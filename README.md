@@ -1,10 +1,7 @@
 <p align="center"><a href="https://nuluvium.com"><img src="https://raw.githubusercontent.com/nuluviumhq/nuluviumhq/main/assets/banner.png" alt="Nuluvium: your trades don't trace back to you" width="100%"></a></p>
 
 <p align="center">
-<a href="https://nuluvium.com/stats"><img alt="approved deposits" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstats.nuluvium.com%2Fstats&query=%24.headline.approvedDeposits&label=approved%20deposits&color=0c3628&style=flat-square"></a>
-<a href="https://nuluvium.com/stats"><img alt="USDG shielded" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstats.nuluvium.com%2Fstats&query=%24.headline.shieldedUsdg&label=shielded&suffix=%20USDG&color=3d5c47&style=flat-square"></a>
-<a href="https://nuluvium.com/stats"><img alt="pieces routed" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstats.nuluvium.com%2Fstats&query=%24.headline.piecesRouted&label=pieces%20routed&color=0c3628&style=flat-square"></a>
-<img alt="network" src="https://img.shields.io/badge/network-Robinhood%20Chain%20testnet-b08a3c?style=flat-square">
+<img alt="network" src="https://img.shields.io/badge/network-Robinhood%20Chain%20mainnet-b08a3c?style=flat-square">
 </p>
 
 # Nuluvium
@@ -15,14 +12,16 @@ split into pieces of random size, sent at random times, and each piece is bought
 through a relayer. Other readers of the chain can see the trades, but not that they are yours.
 
 Privacy is from other readers of the chain, not from Robinhood. It grows with the crowd: with few
-deposits, timing and amounts can still point a piece to its deposit. The numbers above are live.
+deposits, timing and amounts can still point a piece to its deposit.
 
-**Testnet only, test tokens.** Deposits are capped at 1,000 USDG each until an independent audit.
+**Live on Robinhood Chain mainnet** with real USDG and no deposit cap. Not audited: deposit only what
+you can afford to lose. Not offered in the US, the EU, the UK, Canada, Switzerland or places where the
+stock tokens are restricted. Testnet stays open as a practice mode with test tokens.
 
 ## Use it
 
 - **People:** the web app at [nuluvium.com](https://nuluvium.com/app). Log in with email or a wallet, deposit, and place an order in pieces.
-- **AI agents:** an MCP server that runs on the agent's own machine, so its secret and its orders never leave it. Setup: [docs/mcp.md](https://github.com/nuluviumhq/nuluvium/blob/main/docs/mcp.md). An npm package (`@nuluvium/mcp`) is coming.
+- **AI agents:** an MCP server that runs on the agent's own machine, so its secret and its orders never leave it. Start with `npx -y @nuluvium/mcp init` ([npm](https://www.npmjs.com/package/@nuluvium/mcp), [docs](https://github.com/nuluviumhq/nuluvium/blob/main/docs/mcp.md)).
 
 ## Open source
 
